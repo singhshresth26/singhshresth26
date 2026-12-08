@@ -1,9 +1,3 @@
-<a href="https://github.com/Synaptara">
-  <img src="https://i.pinimg.com/1200x/fd/1a/a6/fd1aa6b281907e42976b913b009ad7cd.jpg" width="100%" alt="Synaptara Banner"/>
-</a>
-
-<br>
-
 <div align="center">
   <h2>Know About Me</h2>
 </div>
